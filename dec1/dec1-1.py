@@ -1,7 +1,7 @@
-from heapq import nsmallest
+from heapq import nlargest
 
 # get the file and read the contents
-with open("dec1.txt", "r", encoding="utf-8") as file:
+with open("dec1/dec1.txt", "r", encoding="utf-8") as file:
     input = file.read()
 
 # make everything an int
@@ -15,12 +15,12 @@ for id in ids:
     else:
         id_dict[id] = 1;
 
-# find the smallest numbers
-smallest = nsmallest(3, id_dict, key=id_dict.get)
+# find the largest numbers
+largest = nlargest(3, id_dict, key=id_dict.get)
 
 # multiply everyting together
 output = 1
-for num in smallest:
+for num in largest:
     output *= num
 
 # yay!
