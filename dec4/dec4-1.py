@@ -1,3 +1,9 @@
+"""To figure out the barcode:
+First, eliminate the barcodes that can be printed with one instruction. Then, separate the characters in the barcode into
+groups of two, and stack them on top of each other. If every letter in one column matches or is "?", the column is 
+validated. If every column works, the number of instructions needed to print the barcode is 2. Otherwise, increase the
+number of columns and repeat."""
+
 from itertools import batched
 
 # read the file

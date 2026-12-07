@@ -1,3 +1,6 @@
+"""A large improvement on the algorithm in Part 1. For every tree in the grid, the distance between every tree underneath
+and to the right of that tree is calculated, then the square is plotted and grids checked for trees."""
+
 # read the file
 with open("dec3/dec3.txt", "r", encoding="utf-8") as file:
     puzzle = file.read()

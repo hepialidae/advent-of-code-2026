@@ -1,3 +1,7 @@
+"""The algorithm first considers the size of the square, running through every possible square from length 1 to length
+141. Then, it checks every grid for a tree, plots the size of the potential square, and the respective grids for a tree.
+In hindsight, this is pretty inefficient."""
+
 # read the file
 with open("dec3/dec3.txt", "r", encoding="utf-8") as file:
     puzzle = file.read()
