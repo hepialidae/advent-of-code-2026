@@ -1,5 +1,4 @@
 import math
-import random
 
 # read the file
 with open("dec6/dec6.txt", "r", encoding="utf-8") as file:
